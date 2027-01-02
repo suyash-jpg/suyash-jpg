@@ -17,8 +17,9 @@
 ## 🚀 About Me
 
 - 💳 Building **ZenovaPay and Buildora**
-- 🌱 Learning **Microservices, Kubernetes & DevOps**
-- 🤖 Exploring **LLMs & RAG**
+- 🌱 **Microservices, Kubernetes & DevOps**
+- 🤖**LLMs & RAG**
+- 🤖**Gen AI & Agentic AI**
 - 🤝 Open to collaborating on **Backend, AI & Open Source**
 - 💬 Ask me about **Java, Spring Boot, REST APIs & Backend Development**
 - 🌐 Portfolio: **https://suyashmaurya.in**
